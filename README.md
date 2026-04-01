@@ -305,14 +305,17 @@ If the channels contain channels, the question is no longer what the board looks
 
 ---
 
-## About the Author
+## Author
 
-Nick Trolian is a software engineer with over two decades of experience designing mission-critical relational systems for the Department of Defense. He now designs AI agent governance architectures and builds relational intelligence products at Flux Forge Labs, the company he founded. The Monarchy Pattern — his governance framework for multi-agent orchestration — is published on GitHub, and the research in this paper was conducted within the production system it governs. He builds the systems, instruments them, and measures what they do.
+Nick Trolian — software engineer, 20+ years designing mission-critical systems for the Department of Defense. Now building AI agent governance architectures at Flux Forge Labs.
 
-He is open to roles in AI agent architecture, governance, and applied research.
+This paper is part of an eight-paper research series exploring how structure governs AI agent behavior. If you’re cloning these repos and running the experiments — I see you. More is coming.
 
-- GitHub: [github.com/nicky2tymze](https://github.com/nicky2tymze)
-- LinkedIn: [linkedin.com/in/nicktrolian](https://linkedin.com/in/nicktrolian)
+- [GitHub](https://github.com/nicky2tymze)
+- [LinkedIn](https://linkedin.com/in/nicktrolian)
+- Email: nicktrolian@gmail.com
+
+Open to roles in AI agent architecture, governance, and applied research.
 
 ---
 
